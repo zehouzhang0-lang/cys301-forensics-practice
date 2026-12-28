@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/Agent.md
+!/AGENTS.md
+!/lectures/
+!/forms/
+!/SHA256SUMS.txt
