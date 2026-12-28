@@ -4,6 +4,14 @@
 
 **[打开完整 Agent 提示词](Agent.md)**　·　[下载公开资料 ZIP](https://github.com/zehouzhang0-lang/cys301-forensics-practice/archive/refs/heads/main.zip)　·　[教师讲义](lectures)　·　[空白表格](forms)
 
+## 用浏览器逐步练习
+
+请先[下载公开版 ZIP](https://github.com/zehouzhang0-lang/cys301-forensics-practice/archive/refs/heads/main.zip)，解压后双击 **Guide.html**。你可以在左边选择练习路线，再按照右边的中文说明和蓝框示意图操作。每一步都列出了检查方法和找不到按钮时的处理办法。网页默认联网优先，也可完全离线查看。页面不会自动连接你的软件。
+
+如果你想生成针对这次题目的操作页，请将 [Agent.md](Agent.md) 和允许分享的练习题交给新的 Agent。它会先清点能读取的材料，再用 [Guide.html](Guide.html) 作为样板生成新文件。只交给它提示词时，能读取哪些课件取决于它的实际网络及文件权限。
+
+如果想在中途改用后台处理，请选择“交给 Agent 后台完成”，再将接手单发给 Agent。它需要可用的无界面 MCP 接口和相应授权，才能在不接管鼠标和键盘的情况下运行。你也可以让它只复核已有结果。页面上的进度只反映你手动核对的步骤。换机或关闭网页前请下载接手单。
+
 ## 第一次使用
 
 将 [Agent.md](Agent.md) 交给助手，提供本次练习的完整题面和允许分享的材料。选择一句开始。
